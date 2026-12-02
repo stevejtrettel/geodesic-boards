@@ -6,7 +6,8 @@
     "checkJs": false,
     "baseUrl": ".",
     "paths": {
-      "@/*": ["src/*"]
+      "@/*": ["src/*"],
+      "math-art-kit/*": ["../math-art/kit/*"]
     }
   },
   "exclude": ["node_modules", "dist"]
